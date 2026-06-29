@@ -1,0 +1,7 @@
+Candidate: John Doe
+Headline: Experienced backend engineer
+Email: johndoe@gmail.com
+Phone: (415) 555-1234
+Skills: Python, Java, AWS, REST API, python
+
+Great candidate. Spoke with him today.

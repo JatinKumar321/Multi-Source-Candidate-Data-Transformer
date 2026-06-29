@@ -1,0 +1,22 @@
+[
+  {
+    "id": 101,
+    "candidateName": "John Doe",
+    "contactEmail": "john.doe@example.com",
+    "mobile": "+14155551234",
+    "location": {
+      "city": "San Francisco",
+      "state": "CA",
+      "country": "US"
+    },
+    "workHistory": [
+      {
+        "companyName": "Tech Corp",
+        "jobTitle": "Senior Software Engineer",
+        "startDate": "2018-05",
+        "endDate": "2023-01"
+      }
+    ],
+    "skills": "Python, Go, Docker"
+  }
+]
