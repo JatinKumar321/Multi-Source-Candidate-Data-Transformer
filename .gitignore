@@ -1,4 +1,6 @@
 venv/
 __pycache__/
 .pytest_cache/
-output.json
+*.pyc
+design.md
+design.tex
