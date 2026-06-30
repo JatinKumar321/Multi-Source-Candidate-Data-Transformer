@@ -41,5 +41,4 @@ Tests are written using `pytest`.
 python -m pytest tests/
 ```
 
-## Design Document
-Please see `design.md` for a one-page technical breakdown of the pipeline design, schema, and edge cases.
+
